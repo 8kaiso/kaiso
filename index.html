@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VFX Portfolio, Showreel & CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Gothic Cross Intro Curtain (Ma — quiet opening) -->
+  <div id="intro-curtain" class="intro-curtain" aria-label="Mở đầu">
+    <div class="intro-cross-wrap">
+      <svg class="intro-cross-svg" viewBox="0 0 80 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="crossWine" x1="40" y1="8" x2="40" y2="112" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#c05c67"/>
+            <stop offset="50%" stop-color="#a84852"/>
+            <stop offset="100%" stop-color="#6e1d26"/>
+          </linearGradient>
+        </defs>
+        <!-- Vertical Gothic Cross Stem -->
+        <path d="M40 8 L45 16 L42.8 19 L42.8 36 L58 36 L61 33 L69 39.5 L61 46 L58 43 L42.8 43 L42.8 53 L45.5 57.5 L42.8 62 L42.2 108 L40 113 L37.8 108 L37.2 62 L34.5 57.5 L37.2 53 L37.2 43 L22 43 L19 46 L11 39.5 L19 33 L22 36 L37.2 36 L37.2 19 L35 16 Z" fill="url(#crossWine)"/>
+        <!-- Subtle inner highlight -->
+        <path d="M40 14 L40 106 M17 39.5 L63 39.5" stroke="#e28d96" stroke-opacity="0.35" stroke-width="1" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span id="brand-name">VFX Portfolio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#about">Giới thiệu</a>
+        <a href="#showreel">Showreel</a>
+        <a href="#cv">CV</a>
+        <a href="editor.html">Thêm Showreel</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Đổi sắc thái"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About -->
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div id="hero-status" class="status-badge hero-stagger hero-stagger-1"></div>
+          <h1 id="hero-name" class="hero-stagger hero-stagger-2"></h1>
+          <p id="hero-role" class="hero-role hero-stagger hero-stagger-3"></p>
+          <p id="hero-bio" class="hero-bio hero-stagger hero-stagger-3"></p>
+          <div class="hero-cta hero-stagger hero-stagger-4">
+            <a href="#showreel" class="btn btn-primary">Xem Showreel</a>
+            <a href="#cv" class="btn btn-outline">Xem CV</a>
+          </div>
+        </div>
+        <div class="avatar-medallion hero-stagger hero-stagger-3">
+          <img id="hero-avatar" class="hero-avatar" src="" alt="Avatar" />
+          <img class="avatar-frame-overlay" src="assets/avatar-gothic-frame.jpg" alt="" aria-hidden="true" />
+        </div>
+      </div>
+    </section>
+
+    <div class="gothic-divider ma-reveal" aria-hidden="true"><span>†</span></div>
+
+    <!-- Showreel & Video Breakdowns -->
+    <section id="showreel" class="section">
+      <div class="container">
+        <div class="section-header ma-reveal">
+          <div>
+            <h2 class="section-title">Showreel &amp; Breakdowns</h2>
+            <p class="section-subtitle">Tuyển tập những khung hình kỹ xảo, mô phỏng và tác phẩm đã thực hiện.</p>
+          </div>
+          <a href="editor.html" class="btn btn-outline btn-sm">+ Thêm Video / Ảnh</a>
+        </div>
+
+        <div class="showreel-toolbar ma-reveal">
+          <div id="showreel-filter" class="showreel-filter" role="tablist" aria-label="Lọc danh mục Showreel">
+            <button type="button" class="filter-tab active" data-cat="ALL">Tất cả</button>
+            <button type="button" class="filter-tab" data-cat="3D">3D</button>
+            <button type="button" class="filter-tab" data-cat="2D">2D</button>
+            <button type="button" class="filter-tab" data-cat="STYLE LIST">Style List</button>
+          </div>
+
+          <div id="showreel-view-toggle" class="view-style-toggle" role="group" aria-label="Kiểu hiển thị Showreel">
+            <button type="button" class="view-btn active" data-view="grid" title="Dạng lưới (Grid)">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 1h6v6H1V1zm8 0h6v6H9V1zM1 9h6v6H1V9zm8 0h6v6H9V9z"/></svg>
+              <span>Grid</span>
+            </button>
+            <button type="button" class="view-btn" data-view="list" title="Dạng danh sách (List)">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2h14v2.5H1V2zm0 4.75h14v2.5H1v-2.5zm0 4.75h14V14H1v-2.5z"/></svg>
+              <span>List</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="showreel-sections">
+          <div class="empty-state">Đang tải danh sách tác phẩm...</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gothic-divider ma-reveal" aria-hidden="true"><span>†</span></div>
+
+    <!-- CV: Experience, Education & Software -->
+    <section id="cv" class="section">
+      <div class="container">
+        <div class="section-header ma-reveal">
+          <div>
+            <h2 class="section-title">Curriculum Vitae (CV)</h2>
+            <p class="section-subtitle">Hành trình nghề nghiệp, công cụ chuyên môn và học vấn.</p>
+          </div>
+          <div id="cv-actions"></div>
+        </div>
+
+        <div class="cv-grid">
+          <div class="cv-left-col">
+            <div class="cv-block ma-reveal">
+              <h3 class="cv-heading">Thông tin cá nhân</h3>
+              <div id="cv-personal" class="cv-timeline"></div>
+            </div>
+
+            <div class="cv-block ma-reveal">
+              <h3 class="cv-heading">Kinh nghiệm làm việc</h3>
+              <div id="cv-experience" class="cv-timeline"></div>
+            </div>
+          </div>
+
+          <div class="cv-block ma-reveal">
+            <h3 class="cv-heading">Học vấn &amp; Đào tạo</h3>
+            <div id="cv-education" class="cv-timeline"></div>
+          </div>
+        </div>
+
+        <div class="cv-block ma-reveal">
+          <h3 class="cv-heading">Kỹ năng</h3>
+          <div id="skills-list" class="skills-list"></div>
+        </div>
+
+        <div class="cv-block ma-reveal">
+          <h3 class="cv-heading">Phần mềm</h3>
+          <div id="software-list" class="skills-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-year"></span>
+      <span id="footer-text"></span>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý Folder Showreel — Video & Ảnh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span id="brand-name">VFX Portfolio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html#about">Giới thiệu</a>
+        <a href="index.html#showreel">Showreel</a>
+        <a href="index.html#cv">CV</a>
+        <a href="editor.html" class="active">Thêm Showreel</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Đổi sắc thái"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container editor-layout">
+    <div class="section-header">
+      <div>
+        <h1 class="section-title">Quản lý Folder Showreel</h1>
+        <p class="section-subtitle">
+          Tạo folder dự án mới (video / ảnh chính) hoặc thêm ảnh / video phụ vào folder đã có.
+        </p>
+      </div>
+      <div id="server-status" class="server-badge">Đang kiểm tra chế độ lưu...</div>
+    </div>
+
+    <div class="mode-switch">
+      <button type="button" class="mode-btn active" data-mode="new-folder">1. Tạo Folder Dự án mới</button>
+      <button type="button" class="mode-btn" data-mode="add-to-folder">2. Thêm ảnh / video vào Folder đã có</button>
+    </div>
+
+    <section id="panel-showreel">
+      <div id="folder-picker-wrap" class="field" style="display: none; margin-bottom: 20px;">
+        <label for="target-folder-select">Chọn Folder Dự án muốn thêm vào</label>
+        <select id="target-folder-select">
+          <option value="">Đang tải danh sách folder...</option>
+        </select>
+      </div>
+
+      <div class="import-box">
+        <div>
+          <strong id="import-box-title">Import Video (.mp4, .webm, .mov) hoặc Ảnh (.png, .jpg, .webp, .gif)</strong>
+          <span>Hoặc bạn có thể dán link YouTube / Vimeo / link ảnh vào ô bên dưới.</span>
+        </div>
+        <label class="btn btn-outline btn-sm" style="cursor: pointer;">
+          Chọn Video / Ảnh từ máy
+          <input id="import-video-file" type="file" accept="video/mp4,video/webm,video/quicktime,image/png,image/jpeg,image/webp,image/gif,.mp4,.webm,.mov,.png,.jpg,.jpeg,.webp,.gif" hidden />
+        </label>
+      </div>
+
+      <div id="selected-video-info" style="margin-bottom: 14px; font-size: 0.9rem; color: var(--blood-bright); display: none;"></div>
+      <img id="selected-image-preview" src="" alt="Preview" style="display: none; max-height: 240px; border-radius: 2px; margin-bottom: 14px; border: 1px solid var(--border-strong);" />
+
+      <div class="editor-meta-grid">
+        <div class="field">
+          <label for="reel-title">Tiêu đề (Title)</label>
+          <input id="reel-title" type="text" placeholder="Ví dụ: VFX Showreel 2026 hoặc Breakdown Pass 01" />
+        </div>
+        <div class="field folder-only-field">
+          <label for="reel-category">Danh mục (3D / 2D / Style List)</label>
+          <select id="reel-category">
+            <option value="3D">3D</option>
+            <option value="2D">2D</option>
+            <option value="STYLE LIST">Style List</option>
+          </select>
+        </div>
+        <div class="field folder-only-field">
+          <label for="reel-year">Năm thực hiện</label>
+          <input id="reel-year" type="text" placeholder="2026" />
+        </div>
+        <div class="field folder-only-field">
+          <label for="reel-software">Phần mềm sử dụng (cách nhau dấu phẩy)</label>
+          <input id="reel-software" type="text" placeholder="NukeX, Houdini, Karma" />
+        </div>
+      </div>
+
+      <div class="field" style="margin-bottom: 14px;">
+        <label for="reel-url">Link Video / Ảnh (YouTube, Vimeo, .mp4 hoặc .png/.jpg)</label>
+        <input id="reel-url" type="text" placeholder="https://www.youtube.com/watch?v=... hoặc để trống nếu bạn đã chọn file từ máy" />
+      </div>
+
+      <div class="field">
+        <label for="reel-description">Mô tả riêng (Description)</label>
+        <textarea id="reel-description" rows="4" placeholder="Mô tả chi tiết vai trò của bạn trong shot/ảnh này, kỹ thuật sử dụng (Compositing, Pyro, Lookdev...)"></textarea>
+      </div>
+
+      <div class="editor-toolbar">
+        <a href="index.html#showreel" class="btn btn-outline">← Xem Showreel trên trang chủ</a>
+        <button id="save-reel-btn" class="btn btn-primary" type="button">Tạo Folder Dự án</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-year"></span>
+      <span id="footer-text"></span>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/editor.js"></script>
+</body>
+</html>
