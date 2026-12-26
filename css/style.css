@@ -89,6 +89,14 @@ img {
   padding: 0 24px;
 }
 
+.admin-only {
+  display: none !important;
+}
+
+body.is-admin .admin-only {
+  display: inline-flex !important;
+}
+
 /* ==========================================================================
    HEADER / MINIMAL GOTHIC NAVBAR
    ========================================================================== */
