@@ -31,6 +31,13 @@
   </header>
 
   <main class="container editor-layout">
+    <div id="admin-lock-notice" class="empty-state" style="display: none; margin-top: 24px;">
+      <h2 style="font-family: var(--font-display); margin: 0 0 10px; color: var(--bone);">Khu vực dành riêng cho Admin</h2>
+      <p style="margin: 0 0 20px;">Trang quản lý &amp; thêm Showreel chỉ hoạt động khi bạn mở trên máy cá nhân (<code>localhost</code>).</p>
+      <a href="index.html" class="btn btn-primary">← Quay lại trang chủ</a>
+    </div>
+
+    <div id="admin-studio-wrap">
     <div class="section-header">
       <div>
         <h1 class="section-title">Quản lý Folder Showreel</h1>
@@ -106,6 +113,7 @@
         <button id="save-reel-btn" class="btn btn-primary" type="button">Tạo Folder Dự án</button>
       </div>
     </section>
+    </div>
   </main>
 
   <footer class="site-footer">
