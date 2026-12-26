@@ -1,0 +1,69 @@
+[
+  {
+    "id": "vfx-showreel-2026",
+    "category": "3D",
+    "title": "3D FX Showreel 2026 — Houdini Simulation & Lookdev",
+    "description": "Tổng hợp các shot FX Simulation (Pyro, RBD Destruction, Debris) và Lookdev render bằng Houdini & Karma XPU trong năm 2025–2026.",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "mediaType": "video",
+    "software": ["Houdini", "Karma", "Maya"],
+    "year": "2026",
+    "items": [
+      {
+        "id": "pass-pyro-02",
+        "title": "FX Lookdev: Atmospheric Smoke & Embers",
+        "description": "Render thử nghiệm mật độ khói và tàn lửa tương tác ngược sáng bằng Karma XPU.",
+        "mediaUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1200&q=80",
+        "mediaType": "image"
+      },
+      {
+        "id": "rbd-fracture-01",
+        "title": "RBD Fracture & Velocity Field",
+        "description": "Thiết lập Voronoi fracture và trường vận tốc mảnh vỡ trước khi đưa vào Pyro solver.",
+        "mediaUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1200&q=80",
+        "mediaType": "image"
+      }
+    ]
+  },
+  {
+    "id": "2d-compositing-reel-2025",
+    "category": "2D",
+    "title": "2D Compositing Reel — Keying, Clean-plate & Set Extension",
+    "description": "Tuyển tập các shot 2D Compositing, tách phông xanh, xóa dây/clean-plate, ghép bầu trời và cân màu hoàn thiện trong NukeX & After Effects.",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "mediaType": "video",
+    "software": ["NukeX", "After Effects", "DaVinci Resolve"],
+    "year": "2025",
+    "items": [
+      {
+        "id": "pass-comp-01",
+        "title": "Breakdown: Multi-pass EXR Compositing",
+        "description": "Tách lớp AOV (Diffuse, Specular, Volume, Z-Depth) và ghép ánh sáng môi trường trong NukeX.",
+        "mediaUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80",
+        "mediaType": "image"
+      }
+    ]
+  },
+  {
+    "id": "style-list-gothic-env-2026",
+    "category": "STYLE LIST",
+    "title": "Uống Nước Nhớ Nguồn — Quốc Thiên, Lâm Bảo Ngọc (Official MV)",
+    "description": "Định hình phong cách thị giác cho các nhân vật cho Official MV.",
+    "videoUrl": "https://www.youtube.com/watch?v=SUgXRvV-5xM",
+    "mediaType": "video",
+    "software": [],
+    "year": "2026",
+    "items": []
+  },
+  {
+    "id": "style-list-soc-dame-2026",
+    "category": "STYLE LIST",
+    "title": "SỐC DAME — Left Hand ft. Wxrdie (Official MV)",
+    "description": "Định hình phong cách thị giác, tạo hình nhân vật và sắc thái đường phố cá tính cho Official MV SỐC DAME.",
+    "videoUrl": "https://www.youtube.com/watch?v=badHzS3PYyI",
+    "mediaType": "video",
+    "software": [],
+    "year": "2026",
+    "items": []
+  }
+]
