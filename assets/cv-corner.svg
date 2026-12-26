@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <g stroke="#b8b5ad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer crisp corner line -->
+    <path d="M80 8 L8 8 L8 80"/>
+    <!-- Inner parallel line curving into Gothic scrolls at the corner -->
+    <path d="M80 14 L34 14 C28 14, 24 18, 24 22 C24 25.5, 27 27.5, 29.5 26 C31.5 24.8, 30.8 22, 28.5 22"/>
+    <path d="M14 80 L14 34 C14 28, 18 24, 22 24 C25.5 24, 27.5 27, 26 29.5 C24.8 31.5, 22 30.8, 22 28.5"/>
+    <!-- Diagonal Gothic corner flourish / trident -->
+    <path d="M9 9 L21 21"/>
+    <path d="M13 18 C17 16, 21 15, 24 11"/>
+    <path d="M18 13 C16 17, 15 21, 11 24"/>
+    <path d="M15 26 C18 22, 22 18, 26 15"/>
+  </g>
+</svg>
