@@ -76,21 +76,29 @@
 
   async function checkLocalServer() {
     const badge = document.getElementById("server-status");
-    try {
-      const res = await fetch("/api/ping", { cache: "no-cache" });
-      if (res.ok) {
-        const data = await res.json();
-        if (data && data.ok) {
-          isLocalServer = true;
-          badge.innerHTML = `<span class="status-dot"></span><span>Localhost: Lưu &amp; Import trực tiếp</span>`;
-          return;
+    const lockNotice = document.getElementById("admin-lock-notice");
+    const studioWrap = document.getElementById("admin-studio-wrap");
+    const isLocalHost = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+
+    if (isLocalHost) {
+      try {
+        const res = await fetch("/api/ping", { cache: "no-cache" });
+        if (res.ok) {
+          const data = await res.json();
+          if (data && data.ok) {
+            isLocalServer = true;
+            badge.innerHTML = `<span class="status-dot"></span><span>Localhost: Lưu &amp; Import trực tiếp</span>`;
+            return;
+          }
         }
+      } catch {
+        // Fallback below
       }
-    } catch {
-      // Static hosting mode
     }
+
     isLocalServer = false;
-    badge.textContent = "Chế độ tĩnh: Cần chạy localhost để lưu trực tiếp";
+    if (studioWrap) studioWrap.style.display = "none";
+    if (lockNotice) lockNotice.style.display = "block";
   }
 
   importMediaInput.addEventListener("change", (e) => {

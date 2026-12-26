@@ -111,6 +111,7 @@
   let allReels = [];
   let activeCategory = "ALL";
   let activeView = localStorage.getItem("showreel-view") || "grid";
+  const isLocalAdmin = location.hostname === "localhost" || location.hostname === "127.0.0.1";
 
   function renderReelCardHtml(item, idx) {
     const tagsHtml = (item.software || [])
@@ -291,7 +292,7 @@
           <div class="tag-row" style="margin-bottom:0">${tagsHtml}</div>
         </div>
         <div class="folder-header-actions">
-          <a href="editor.html?folder=${encodeURIComponent(folder.id)}" class="btn btn-outline btn-sm">+ Thêm vào folder này</a>
+          ${isLocalAdmin ? `<a href="editor.html?folder=${encodeURIComponent(folder.id)}" class="btn btn-outline btn-sm">+ Thêm vào folder này</a>` : ""}
           <button type="button" class="folder-close-btn" aria-label="Đóng">✕</button>
         </div>
       </div>
@@ -478,6 +479,9 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    if (isLocalAdmin) {
+      document.body.classList.add("is-admin");
+    }
     renderProfile();
     initShowreelFilters();
     loadShowreels();
